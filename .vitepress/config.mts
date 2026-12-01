@@ -372,7 +372,7 @@ export default defineConfig({
       },
     },
   },
-  srcExclude: ['**/README.md', '**/LICENSE.md'],
+  srcExclude: ['**/README.md', '**/LICENSE.md', 'AGENTS.md', 'CLAUDE.md'],
   rewrites: {
     'latest/:path*': ':path*',
     'patch/:path*': ':path*',

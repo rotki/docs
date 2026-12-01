@@ -20,7 +20,7 @@ const SKIP_DIRS = new Set(['node_modules', '.git', '.vitepress', 'dist', 'cache'
  * Never published, so they are neither a link source nor an anchor target.
  * Mirrors `srcExclude` in `.vitepress/config.mts`. Keep the two in step.
  */
-const SKIP_FILES = new Set(['README.md', 'LICENSE.md']);
+const SKIP_FILES = new Set(['README.md', 'LICENSE.md', 'AGENTS.md', 'CLAUDE.md']);
 
 /** A markdown link to an internal page with an anchor: `](/some/page#the-anchor)`. */
 const ANCHORED_LINK = /]\(\/([\w/-]+)#([\w-]+)\)/g;
