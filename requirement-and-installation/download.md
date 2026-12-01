@@ -10,7 +10,7 @@ Pick the package for your platform:
 
 - **Linux** — `rotki-linux_x86_64-*.AppImage` (or `.tar.xz`)
 - **macOS** — `rotki-darwin-*.dmg` (Intel or Apple Silicon)
-- **Windows** — `rotki-win32-*.exe` (installer)
+- **Windows** — `rotki-win32_x64-*.exe` (installer)
 
 After installing, you can optionally [verify your download](/requirement-and-installation/verify) to confirm the binary is authentic.
 
