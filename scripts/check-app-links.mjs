@@ -17,7 +17,7 @@ import process from 'node:process';
 
 const ROOT = resolve(import.meta.dirname, '..');
 const SKIP_DIRS = new Set(['node_modules', '.git', '.vitepress', 'dist', 'cache', 'scripts', 'public', 'screenshots']);
-const SKIP_FILES = new Set(['README.md', 'LICENSE.md']);
+const SKIP_FILES = new Set(['README.md', 'LICENSE.md', 'AGENTS.md', 'CLAUDE.md']);
 
 /** `page path` -> anchors the app links to. An empty array means the app only links to the page. */
 const APP_LINKS = {
