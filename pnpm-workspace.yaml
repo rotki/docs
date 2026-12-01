@@ -14,10 +14,14 @@ strictDepBuilds: true
 saveExact: true
 
 overrides:
+  # GHSA-238p-pmpm-9mq7, pulled in by @eslint/markdown through micromark-extension-math
+  katex@<0.18.2: 0.18.11
+  # GHSA-g3hv-75wg-m249, pulled in by @typescript-eslint/typescript-estree
+  minimatch@>=7.0.0 <11.0.1: 11.0.9
   # oxfmt 0.35 pins tinypool 2.1.0 (GHSA prototype pollution to RCE); drop once
   # @rotki/eslint-config ships an eslint-plugin-format on a fixed oxfmt.
-  oxfmt>tinypool: 2.1.2
-  vitepress>vite: npm:vite@8.3.5
+  oxfmt>tinypool: 2.2.0
+  vitepress>vite: npm:vite@8.3.8
 
 allowBuilds:
   esbuild: true

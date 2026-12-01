@@ -324,7 +324,7 @@ export default defineConfig({
           { text: 'Contributing as a Developer', link: '/contribution-guides/contribute-as-developer' },
           { text: 'Working on Issues', link: '/contribution-guides/working-on-issues' },
           { text: 'Python Code Testing', link: '/contribution-guides/python-testing' },
-          { text: 'Vue/Typescript', link: '/contribution-guides/vue-typescript' },
+          { text: 'Vue/TypeScript', link: '/contribution-guides/vue-typescript' },
           { text: 'Manual Testing', link: '/contribution-guides/manual-testing' },
           { text: 'Code Profiling', link: '/contribution-guides/code-profiling' },
           { text: 'rotki Database', link: '/contribution-guides/rotki-database' },
@@ -373,7 +373,7 @@ export default defineConfig({
       },
     },
   },
-  srcExclude: ['**/README.md', '**/LICENSE.md'],
+  srcExclude: ['**/README.md', '**/LICENSE.md', 'AGENTS.md', 'CLAUDE.md'],
   rewrites: {
     'latest/:path*': ':path*',
     'patch/:path*': ':path*',

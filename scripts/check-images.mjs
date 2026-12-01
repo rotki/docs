@@ -31,7 +31,7 @@ const SKIP_DIRS = new Set(['node_modules', '.git', '.vitepress', 'dist', 'cache'
  * Never published, so their prose is not a page and its `/images/...` mentions are not references.
  * Mirrors `srcExclude` in `.vitepress/config.mts`. Keep the two in step.
  */
-const SKIP_FILES = new Set(['README.md', 'LICENSE.md']);
+const SKIP_FILES = new Set(['README.md', 'LICENSE.md', 'AGENTS.md', 'CLAUDE.md']);
 
 /** Files that can carry an image reference. */
 const TEXT_EXTENSIONS = new Set(['.md', '.vue', '.ts', '.mts', '.js', '.mjs', '.json']);
