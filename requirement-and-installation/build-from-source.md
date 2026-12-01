@@ -14,7 +14,7 @@ Building rotki from source is for contributors and for users who want to run unr
 Before starting, ensure you have the following installed:
 
 - [Git](https://git-scm.com/downloads)
-- [Python 3.11.x](https://www.python.org/downloads/)
+- Python 3.14, which `uv` installs for you (the `develop` branch uses the free-threaded build, `3.14t`)
 - [uv](https://github.com/astral-sh/uv) — Python package manager
 - [Node.js](https://nodejs.org/en/) — check `frontend/package.json` `engines` for the exact supported range
 - [pnpm](https://pnpm.io/) — managed via `corepack` (see [Installing pnpm](#installing-pnpm))
@@ -85,15 +85,18 @@ Install [Homebrew](https://brew.sh/) first if you don't have it. Homebrew is use
 
 == Windows
 
-1. Install [Python 3.11](https://www.python.org/downloads/release/python-3117/) (64-bit).
-2. Make sure Python is on your `Path`. If not, add both the root Python directory and the `Scripts` subdirectory via **Control Panel → System → Advanced system settings → Environment Variables**.
-3. Test with `python` in a Command Prompt. If Windows opens the Store instead, disable the `python.exe` and `python3.exe` aliases under **App execution aliases**.
-4. Install the [Visual Studio Build Tools](https://visualstudio.microsoft.com/vs/) with the **Desktop development with C++** workload.
-5. After `uv sync`, download [miniupnpc for Windows](https://github.com/mrx23dot/miniupnp/releases/download/miniupnpd_2_2_24/miniupnpc_64bit_py39-2.2.24.zip) and copy `miniupnpc.dll` into the venv's site-packages directory. Find the path with:
+You don't need to install Python yourself: `uv` downloads the version rotki uses. You do need a native toolchain and a few tools that Linux and macOS ship with. [Windows Build Machine](/contribution-guides/windows-build-machine) walks through a complete setup; in short:
 
-   ```sh
-   uv run python -c "import site; print(site.getsitepackages()[0])"
+1. Install the Visual Studio **Build Tools** (2026, or 2022) with only the MSVC x64 build tools and a Windows 11 SDK. The full Visual Studio IDE and the whole **Desktop development with C++** workload are not needed. See [Install the tools](/contribution-guides/windows-build-machine#install-the-tools) for the one-line `winget` command.
+2. Install [Strawberry Perl](https://strawberryperl.com/) (`winget install --id StrawberryPerl.StrawberryPerl -e`). Building SQLCipher's bundled OpenSSL needs it, and the Perl that comes with Git fails on it.
+3. Clone into a short path such as `C:\dev\rotki`. Enabling long paths in Windows is not enough on its own, because parts of the toolchain ignore it.
+4. Before the [frontend setup](#frontend-setup), point node-gyp at uv's Python, or `pnpm install` fails with `gyp ERR! find Python` while rebuilding Electron's native modules:
+
+   ```powershell
+   [Environment]::SetEnvironmentVariable('PYTHON', (uv python find --system 3.14t), 'User')
    ```
+
+   Run it outside the rotki directory and open a new terminal afterwards.
 
 == Linux
 
@@ -262,4 +265,6 @@ If you see one, go to `Help → Clear Cache`, then `View → Force Reload`. If t
 
 ### Windows build tool errors
 
-If `uv sync` fails on Windows with errors like `Microsoft Visual C++ 14.0 is required`, the Visual Studio Build Tools aren't installed correctly. Make sure you selected the **Desktop development with C++** workload when installing — see the [prerequisites](#backend-setup) above.
+If `uv sync` or a cargo build fails on Windows with errors like `Microsoft Visual C++ 14.0 is required` or `link.exe not found`, the Visual Studio Build Tools are missing the MSVC x64 build tools or the Windows SDK. Check what is installed and add the missing components as described in [Install the tools](/contribution-guides/windows-build-machine#install-the-tools).
+
+If `pnpm install` fails with `gyp ERR! find Python` or `node-gyp failed to rebuild`, set the `PYTHON` variable as described in the [Windows notes](#os-specific-notes) above.

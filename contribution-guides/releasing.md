@@ -139,7 +139,9 @@ release manager should:
 - **Sign the Windows binary locally.** The Windows installer produced by CI
   is unsigned. Download it from the draft release, sign it locally with the
   code-signing certificate, delete the unsigned asset from the draft, and
-  upload the signed installer in its place before publishing.
+  upload the signed installer in its place before publishing. See
+  [Windows Build Machine](/contribution-guides/windows-build-machine#sign)
+  for the machine setup and the signing scripts.
 - Publish the draft when satisfied.
 - **Back-merge `master` → `bugfixes` → `develop`.** Once the release is
   published, merge `master` into `bugfixes`, then `bugfixes` into `develop`,
