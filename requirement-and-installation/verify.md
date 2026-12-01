@@ -35,22 +35,15 @@ shasum -a 512 -c rotki-darwin-vx.x.x.dmg.sha512
 
 ### Windows
 
-Open Command Prompt in the download folder and compute the hash:
+Open PowerShell in the download folder and compare the installer's hash with the one in its `.sha512` file:
 
-```sh
-cd Downloads
-certutil -hashfile rotki-win32-vx.x.x.exe SHA512
+```powershell
+cd ~\Downloads
+(Get-FileHash rotki-win32_x64-vx.x.x.exe -Algorithm SHA512).Hash -eq (Get-Content rotki-win32_x64-vx.x.x.exe.sha512).Trim()
+# True
 ```
 
-The output will look like:
-
-```sh
-SHA512 hash of rotki-win32-v1.6.2.exe:
-a3e0d79724460f642245774ba1af4c7116dfde56503d134c688f406afff5339f70a84a0bdb2556bc0785931b11e2447e3ffcd116cdec9e8a50382ec0165788b4
-CertUtil: -hashfile command completed successfully.
-```
-
-Open the `.sha512` file with Notepad and confirm the hash matches the one above.
+`True` means the file matches. The `.sha512` file holds only the hash, in uppercase. If you compute the hash with `certutil -hashfile rotki-win32_x64-vx.x.x.exe SHA512` instead, it prints the same hash in lowercase, so compare the characters and ignore the case.
 
 ### If the checksum doesn't match
 
