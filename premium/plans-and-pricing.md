@@ -105,7 +105,7 @@ You can upgrade to a higher tier at any time while your subscription is active.
 4. Checkout opens with the payment method you already use. The order summary shows the **Prorated upgrade** amount and what you pay today
 5. Complete the payment. The upgraded tier is active as soon as the payment goes through
 
-<!-- TODO screenshot: Upgrade Your Plan dialog with a higher tier selected (desktop width, cropped) -->
+![Upgrade Your Plan dialog for a Basic monthly plan, with the Advanced plan selected and the Upgrade button](/images/premium/plans-and-pricing/upgrade_plan_dialog.webp)
 
 ::: info Prorated Billing
 An upgrade charges the price difference between the plans for the rest of your current period. Your billing date does not change, and the next renewal is charged at the new tier's price.
