@@ -1,42 +1,50 @@
 ---
-description: Add, view, and remove saved credit and debit cards for rotki premium, set a default payment method, and update card details used for renewals.
+description: Add and remove saved cards for rotki premium in the Payment method section on Billing, choose the card set for auto-renewal, and re-authorize it.
 ---
 
 # Payment Methods
 
-Manage your saved credit/debit cards and payment preferences for rotki premium subscriptions.
+Manage your saved credit/debit cards and choose which one pays for your rotki premium renewals.
 
 ## Accessing Payment Methods
 
-Visit the [payment methods page](https://rotki.com/home/payment-methods) at rotki.com to manage your saved payment methods.
+Saved cards are in the **Payment method** section at the top of the [Billing](https://rotki.com/home/billing) tab of your rotki.com account.
+
+::: info Moved to Billing
+Payment methods used to have their own page. Old links to `rotki.com/home/payment-methods` now open the Billing tab.
+:::
+
+The section appears once you have paid by card or saved a card. If you have only paid with PayPal or crypto and have never saved a card, Billing does not show it; your first card is saved when you pay by card at checkout.
+
+![Payment method section on Billing with a saved Visa card marked Auto-renewal card, Re-authorize, delete and Add card](/images/premium/payment-methods/payment_method_section.webp)
 
 ## Overview
 
-The payment methods page allows you to:
+The **Payment method** section allows you to:
 
 - View all saved credit/debit cards
 - Add new cards without making a purchase
-- Set a default card for subscription renewals (premium subscribers only)
+- Choose the card that pays for your renewals (**Set for auto-renewal**)
+- Re-authorize the auto-renewal card
 - Remove cards you no longer use
-- Update payment information for future renewals
 
 ::: info Automatic Card Saving
-When you purchase a subscription with a credit/debit card, it's automatically saved to your account and will appear on this page. This ensures renewals can process smoothly.
+When you purchase a subscription with a credit/debit card, it's automatically saved to your account and set for auto-renewal, so renewals can process smoothly.
 :::
 
 ## Adding a Payment Method
 
 ### Add Card Without Purchase
 
-You can save a card for future use without making an immediate purchase:
+Once the section is shown, you can save another card for future use without making a purchase. Your e-mail address must be confirmed.
 
-1. Go to the [payment methods page](https://rotki.com/home/payment-methods)
-2. Click **Add Payment Method** or **Add Card**
+1. Go to the **Payment method** section on the [Billing](https://rotki.com/home/billing) tab
+2. Click **Add card**
 3. Enter your card details:
    - Card number
    - Expiration date
    - CVV/CVC code
-4. Click **Save**
+4. Click **Add card** to save it. Your bank may ask you to confirm the card
 
 The card is now available for subscription purchases and renewals.
 
@@ -47,17 +55,19 @@ When you buy a subscription with a credit/debit card:
 1. Enter card details at checkout
 2. Complete the payment
 3. The card is **automatically saved** to your account
-4. It will appear on the payment methods page
-5. It's set as the default for future renewals
+4. It appears in the **Payment method** section on Billing
+5. It's set for auto-renewal
 
 ## Viewing Saved Cards
 
-From the [payment methods page](https://rotki.com/home/payment-methods), you can see:
+Each saved card shows:
 
 - **Card type** (Visa, Mastercard, Amex, etc.)
-- **Last 4 digits** of the card number
+- **Last 4 digits** of the card number (**Card ending in 1234**)
 - **Expiration date**
-- **Default status** (which card will be used for renewals)
+- **Auto-renewal card**, on the card that pays your renewals
+
+An expired card is marked as expired. Delete it and add a new one.
 
 ::: info Security
 For security, only the last 4 digits of your card number are displayed. Full card numbers are never stored or shown.
@@ -65,51 +75,52 @@ For security, only the last 4 digits of your card number are displayed. Full car
 
 ## Setting a Default Card
 
-Active premium subscribers can choose which saved card to use for renewals.
+Active premium subscribers who pay by card can choose which saved card pays for renewals.
 
-### How to Set Default Card
+### How to Set the Auto-Renewal Card
 
-1. Go to the [payment methods page](https://rotki.com/home/payment-methods)
+1. Go to the **Payment method** section on the [Billing](https://rotki.com/home/billing) tab
 2. Find the card you want to use for renewals
-3. Click **Set as Default** or select the default option
-4. The selected card will be used for all future renewals
+3. Click **Set for auto-renewal**
+4. The **Card Verification** dialog shows the amount and date of the next charge. Confirm, and complete the 3D Secure check if your bank asks for it
+5. The card is now marked **Auto-renewal card** and replaces the previous one for all future renewals
 
-::: tip Premium Subscribers Only
-You must have an active premium subscription to set a default card. This feature ensures your subscription renews without interruption.
+::: tip Card subscribers only
+**Set for auto-renewal** appears only while you have an active subscription paid by card. It is not available for crypto subscriptions.
 :::
+
+### Re-authorizing the Auto-Renewal Card
+
+If your bank asks you to confirm the card again, or a renewal failed on an otherwise valid card, click **Re-authorize** on the auto-renewal card and confirm it in the **Card Verification** dialog. This renews the authorization for future charges without changing the card.
 
 ### What Happens at Renewal
 
 When your subscription renews:
 
-- The default card is charged automatically
+- The auto-renewal card is charged automatically
 - You receive a confirmation email
-- An invoice is generated and available on your [subscription page](https://rotki.com/home/subscription)
+- An invoice is generated and listed under **Billing history** on the [Billing](https://rotki.com/home/billing) tab
 - If payment fails, you're notified and can update your payment method
 
 ## Removing a Payment Method
 
 To delete a saved card:
 
-1. Go to the [payment methods page](https://rotki.com/home/payment-methods)
+1. Go to the **Payment method** section on the [Billing](https://rotki.com/home/billing) tab
 2. Find the card you want to remove
-3. Click **Delete** or the delete icon
-4. Confirm the deletion
+3. Click the delete icon on the card
+4. Confirm in the **Remove Saved Card** dialog
 
-::: warning Removing the Default Card
-If you remove the card set as default for renewals:
-
-- Ensure you have another card saved
-- Set a new default card to avoid renewal failures
-- Or be prepared to manually renew your subscription
-  :::
+::: warning The auto-renewal card cannot be deleted
+The card that pays your subscription cannot be deleted. To remove it, first add another card and click **Set for auto-renewal** on it, then delete the old one.
+:::
 
 ## Updating Card Information
 
 You cannot directly edit a saved card. To update card details:
 
-1. Add the new card as a payment method
-2. Set it as the default (if needed)
+1. Add the new card with **Add card**
+2. Click **Set for auto-renewal** on the new card
 3. Remove the old card
 
 This ensures secure handling of payment information.
@@ -118,11 +129,11 @@ This ensures secure handling of payment information.
 
 ### Card Renewals
 
-Subscriptions paid with credit/debit cards renew automatically using your default card.
+Subscriptions paid with credit/debit cards renew automatically using the auto-renewal card.
 
 **Before each renewal:**
 
-- Verify your default card is current and valid
+- Verify your auto-renewal card is current and valid
 - Ensure sufficient funds are available
 - Check the expiration date hasn't passed
 
@@ -132,14 +143,14 @@ If you paid with PayPal:
 
 - Renewals are processed through PayPal directly
 - You manage the payment source in your PayPal account settings
-- The payment methods page doesn't apply to PayPal subscriptions
+- Saved cards on Billing don't apply to PayPal subscriptions
 
 ### Crypto Subscriptions
 
 Crypto subscriptions are **not auto-renewable**:
 
-- Cards are not used or saved
-- You must manually repurchase when the subscription expires
+- Card operations are not available for crypto subscriptions
+- You must pay again when the subscription period ends
 - See [Payment Process](/premium/payment#cryptocurrency-non-renewable) for details
 
 ## Troubleshooting
@@ -150,9 +161,11 @@ If you have trouble saving a card:
 
 1. Verify all card details are entered correctly
 2. Check the card is valid and not expired
-3. Ensure your billing address matches your card's registered address
+3. Complete the confirmation if your bank asks for one
 4. Try a different browser or clear cache
 5. Contact [info@rotki.com](mailto:info@rotki.com) if issues persist
+
+After several failed attempts the site asks you to wait a while before trying again.
 
 ### Renewal failed with my saved card
 
@@ -161,21 +174,22 @@ If an automatic renewal fails:
 1. Check the card hasn't expired
 2. Verify sufficient funds are available
 3. Contact your bank to ensure the charge wasn't blocked
-4. Update your payment method if needed
+4. Click **Re-authorize** on the card, or add a new card and set it for auto-renewal
 5. Manually renew from the [pricing page](https://rotki.com/pricing) if necessary
 
 ::: tip Renewal Notifications
 You'll receive email notifications if a renewal fails, giving you time to update your payment method before your subscription expires.
 :::
 
-### Can't set a default card
+### Can't set the auto-renewal card
 
-If you can't set a default card:
+If **Set for auto-renewal** is missing or fails:
 
-1. Verify you have an **active** premium subscription
+1. Verify you have an **active** premium subscription paid by card
 2. Ensure the card is already saved to your account
-3. Try refreshing the page
-4. Contact [info@rotki.com](mailto:info@rotki.com) for assistance
+3. Complete the confirmation with your bank if it asks for one
+4. Try refreshing the page
+5. Contact [info@rotki.com](mailto:info@rotki.com) for assistance
 
 ### I don't see my cards
 
@@ -184,7 +198,7 @@ If saved cards aren't showing:
 1. Verify you're logged in to the correct account
 2. Check if you completed a card payment (crypto payments don't save cards)
 3. Clear browser cache and reload
-4. Try adding a card manually
+4. If the section shows **We couldn't load your saved cards**, click **Try again**
 
 ## Security and Privacy
 
