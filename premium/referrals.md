@@ -1,5 +1,5 @@
 ---
-description: Create and share rotki premium referral codes. People who use your code get a discount on their first subscription, and you earn account credit when they subscribe. Includes sharing, rewards, and troubleshooting.
+description: Create and share your rotki premium referral code. Friends get a discount on their first subscription, and you earn account credit for your renewals.
 ---
 
 # Referral Program
@@ -25,19 +25,24 @@ You only need a rotki.com account with a confirmed email address to create a ref
 
 ## Creating and Sharing a Referral Code
 
-1. Go to your [subscription page](https://rotki.com/home/subscription).
-2. Find the Referral Code section.
-3. Click Create. A unique code is generated for your account.
-4. Share it in either of two ways:
-   - Copy the code and send it directly, or
-   - Use the built-in share buttons for X, Farcaster, Bluesky, WhatsApp, or Email.
+Your code appears in two places in your rotki.com account:
+
+- **Your referral code** on the [Overview](https://rotki.com/home/subscription) tab, with a link to share it or see the credit history
+- The **Refer a friend** section on the [Billing](https://rotki.com/home/billing#refer-a-friend) tab, with the share buttons, your credit and the credit history
+
+To create and share it:
+
+1. Click **Create referral code** on Overview, or **Create** in **Refer a friend** on Billing. A unique code is generated for your account.
+2. Share it in either of two ways:
+   - Copy the code with the copy button and send it directly, or
+   - Use the share buttons next to **Share via:** for X, Farcaster, Bluesky, WhatsApp, or e-mail.
 
 Your share link looks like `https://rotki.com/products?ref=YOURCODE`. When someone opens it, the discount is remembered and applied automatically at checkout, so they do not have to type anything.
 
-![Referral Code section on the subscription page, showing the code, copy and share buttons, and the referral discount](/images/premium/referrals/referral_code_section.webp)
+![Refer a friend section on Billing with the referral code, copy and share buttons, the referral discount and the available credit](/images/premium/referrals/referral_code_section.webp)
 
 ::: info One code per account
-Each account has a single referral code. Once created, the same code is reused every time you open the Referral Code section.
+Each account has a single referral code. Once created, the same code is shown on Overview and in Refer a friend every time you open them.
 :::
 
 ## Using a Referral Code
@@ -56,8 +61,8 @@ The link is remembered for 30 days, so the discount still applies even if you br
 
 1. Go to the [plans page](https://rotki.com/products) and choose a subscription tier.
 2. Proceed to checkout.
-3. In the Discount/Referral Code field, enter the code and click Apply code.
-4. The discount and "Referral code applied" confirmation appear.
+3. Click **Add a discount or referral code**, enter the code in the **Discount or referral code** field and click **Apply**.
+4. The discount and the "Referral code applied" confirmation appear in the order summary.
 
 ![Checkout order summary with a referral code applied, showing the discount and updated total](/images/premium/referrals/checkout_referral_applied.webp)
 
@@ -71,11 +76,11 @@ When someone you referred makes their first qualifying purchase, you receive acc
 
 <ReferralRewardsTable />
 
-- Your balance and a full history of credit earned and used appear in the Account Credit section of your [subscription page](https://rotki.com/home/subscription).
+- Your balance appears as **Available Credit** on the [Overview](https://rotki.com/home/subscription) tab and in **Refer a friend** on the [Billing](https://rotki.com/home/billing#refer-a-friend) tab. Click **Credit history** in Refer a friend to open a dialog that lists every credit earned and used, with its type, amount, the balance after it, the date and notes.
 - Credit is applied automatically to your subscription purchases, renewals, and upgrades. You do not need to enter anything.
 - Credit is granted once per referred user, on their first non-upgrade purchase.
 
-![Account Credit section showing the available balance and a credit history entry for a referral reward](/images/premium/referrals/account_credit_populated.webp)
+![Available Credit with its Credit history link, and the Credit history dialog with a referral reward entry](/images/premium/referrals/account_credit_populated.webp)
 
 ::: warning How credit can be used
 Account credit can only be applied to rotki subscription purchases and renewals. It cannot be redeemed for cash, refunded, or transferred to another account.
@@ -110,7 +115,7 @@ If someone reports your code does not work:
 
 If the discount does not show at checkout:
 
-1. Confirm the code was entered in the Discount/Referral Code field and Apply code was clicked.
+1. Confirm the code was entered in the **Discount or referral code** field and **Apply** was clicked.
 2. If you used a share link, make sure the discount was not dismissed during checkout.
 3. Check for any error message shown under the code field.
 4. Ensure it is a first-time payment. Renewals and upgrades are not discounted.
@@ -118,12 +123,12 @@ If the discount does not show at checkout:
 
 ### I lost my referral code
 
-1. Go to your [subscription page](https://rotki.com/home/subscription).
-2. Open the Referral Code section. Your code is displayed there.
+1. Go to the [Overview](https://rotki.com/home/subscription) tab. Your code is shown under **Your referral code**.
+2. It is also in the **Refer a friend** section on the [Billing](https://rotki.com/home/billing#refer-a-friend) tab.
 3. If it is not shown, contact [info@rotki.com](mailto:info@rotki.com) for assistance.
 
 ### Where does my referral credit show up?
 
-1. Go to your [subscription page](https://rotki.com/home/subscription).
-2. Open the Account Credit section to see your current balance and full credit history.
+1. Go to the **Refer a friend** section on the [Billing](https://rotki.com/home/billing#refer-a-friend) tab.
+2. **Available Credit** shows your current balance. Click **Credit history** below it to see every credit earned and used. The balance is also on Overview.
 3. Credit is applied automatically to your next purchase, renewal, or upgrade.

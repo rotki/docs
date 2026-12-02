@@ -1,5 +1,5 @@
 ---
-description: Create, manage, and secure the rotki premium API key and secret credentials used to activate your subscription in the app, with security best practices.
+description: Create, replace and secure the rotki premium API key and secret on the Devices & API tab of rotki.com, and add them to the rotki app to activate premium.
 ---
 
 # API Credentials
@@ -17,18 +17,20 @@ The API Key and Secret are authentication credentials that:
 
 ## Creating API Credentials
 
-After purchasing a subscription, you need to manually generate your API credentials:
+After purchasing a subscription, you need to manually generate your API credentials. They are on the [Devices & API](https://rotki.com/home/devices) tab of your rotki.com account, under **Connect the rotki app**, which walks you through three steps for each device:
 
-1. Go to your [subscription page](https://rotki.com/home/subscription)
-2. Navigate to the **API Credentials** section
-3. Click the **Create** button
-4. Your credentials will be generated and displayed:
-   - **API Key** - Your public identifier
-   - **API Secret** - Your private authentication token
-5. You can view both credentials anytime from your subscription page
+1. **Copy your API credentials**. The first time, the section says **You haven't generated an API key**. Click **Generate** to create:
+   - **API key**: your public identifier
+   - **API secret**: your private authentication token
+2. **Add them in the rotki app** (see [Using API Credentials in the App](#using-api-credentials-in-the-app))
+3. **Your device connects**. It shows up in the device list below once it syncs with your account
+
+You can view and copy both credentials from the Devices & API tab at any time. The Overview tab also links there with **Get your API credentials**.
+
+![Connect the rotki app section on Devices & API with the three steps, the hidden API key and secret, and Create new credentials](/images/premium/api-keys/connect_the_rotki_app.webp)
 
 ::: info Manual Generation Required
-API Credentials are not automatically created after payment. You must click the button to generate them for the first time.
+API Credentials are not automatically created after payment. You must click **Generate** to create them for the first time. Without a premium plan, Devices & API shows a link to the plans instead.
 :::
 
 ## Using API Credentials in the App
@@ -46,20 +48,18 @@ After creating your API credentials, add them to rotki:
 
 ### Viewing Your Credentials
 
-From your [subscription page](https://rotki.com/home/subscription):
+From the [Devices & API](https://rotki.com/home/devices) tab:
 
-- Both your API Key and Secret are always visible
-- You can copy them anytime you need
-- You can see when the key was created
+- Your API key and secret are hidden by default. Click the eye button in a field to show it
+- You can copy each one with the copy button next to it, without showing it
 
 ### Regenerating Credentials
 
-If you need to create new credentials:
+If you need to replace your credentials:
 
-1. Go to your [subscription page](https://rotki.com/home/subscription)
-2. Click the **Regenerate** button
-3. Your new API Key and Secret will be generated and displayed
-4. Update credentials on all your devices
+1. Go to the [Devices & API](https://rotki.com/home/devices) tab
+2. Click **Create new credentials**. The new API key and secret replace the old ones at once, without a confirmation step
+3. Your devices stop syncing until you add the new credentials to each of them. Update the credentials in the app on every device you use
 
 ::: tip When to Regenerate
 
@@ -92,9 +92,10 @@ Store your API credentials securely:
 
 If you believe your API credentials have been exposed:
 
-1. **Immediately** regenerate your API credentials from the [subscription page](https://rotki.com/home/subscription) by clicking **Regenerate**
+1. **Immediately** click **Create new credentials** on the [Devices & API](https://rotki.com/home/devices) tab
 2. Update all your legitimate devices with the new credentials
-3. Monitor your account for unusual activity
+3. Remove any device you don't recognize from the device list on the same tab
+4. Monitor your account for unusual activity
 
 ## API Keys and Device Limits
 
@@ -111,18 +112,19 @@ when you exceed your device limit, see the [Device Management](/premium/devices)
 If you see authentication errors:
 
 1. Verify you copied the credentials correctly (no extra spaces)
-2. Ensure your subscription is active (check [subscription page](https://rotki.com/home/subscription))
-3. Verify your API credentials are still visible on the subscription page
-4. Try regenerating your credentials
+2. Ensure your subscription is active (check the [Overview](https://rotki.com/home/subscription) tab)
+3. Verify the credentials in the app match the ones on the [Devices & API](https://rotki.com/home/devices) tab. If someone clicked **Create new credentials**, the old ones no longer work
+4. Try creating new credentials
 
 ### Can't See My API Key/Secret
 
-If you can't see your credentials on the subscription page:
+If you can't see your credentials on the Devices & API tab:
 
 1. Verify you're logged in to the correct rotki.com account
-2. Ensure you've already generated API credentials (if not, click the generate button)
-3. Refresh the page
-4. Contact [info@rotki.com](mailto:info@rotki.com) if the issue persists
+2. Ensure you've already generated API credentials (if not, click **Generate**)
+3. Check your subscription is active: without premium, the tab does not show credentials
+4. Refresh the page
+5. Contact [info@rotki.com](mailto:info@rotki.com) if the issue persists
 
 ### Premium Features Not Working
 
