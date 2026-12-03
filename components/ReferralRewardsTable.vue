@@ -86,8 +86,8 @@ onMounted(async () => {
       </p>
       <p class="referral-table__empty-body">
         The live rates aren't available right now. You can always see the exact
-        discount and reward on your
-        <a href="https://rotki.com/home/subscription">subscription page</a>,
+        discount and reward in the
+        <a href="https://rotki.com/home/billing#refer-a-friend">Refer a friend</a> section of your account,
         where they're shown at the point they apply.
       </p>
     </div>

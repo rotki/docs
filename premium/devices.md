@@ -18,13 +18,15 @@ You can manage devices from two locations:
 
 **On the Website:**
 
-From the [devices list page](https://rotki.com/home/devices), you can see:
+The **Devices** list is on the [Devices & API](https://rotki.com/home/devices) tab of your rotki.com account, below your API credentials. It lists the rotki apps that use your premium subscription, with:
 
-- **Device name** - Identifier for each device
-- **Last active** - When the device last connected
-- **Registration date** - When the device was first added
-- **Current count** - How many devices are active
-- **Your limit** - Maximum allowed for your tier
+- **Label**: the name of each device
+- **Platform**: the operating system it runs on
+- **Last seen**: when the device last connected
+
+The **Devices** card on the [Overview](https://rotki.com/home/subscription) tab shows how many devices are connected, and **What your plan includes** on the same tab shows your tier's device limit.
+
+![Devices list on the Devices & API tab with two devices, their platform, when they were last seen and the rename and delete buttons](/images/premium/devices/website_devices_list.webp)
 
 **In the App:**
 
@@ -40,6 +42,14 @@ From **API Keys** → **rotki Premium**:
 ## Editing Device Names
 
 Device names help you identify which device is which (e.g., "Work Laptop", "Home Desktop", "MacBook Pro").
+
+**On the Website:**
+
+1. Go to the **Devices** list on the [Devices & API](https://rotki.com/home/devices) tab
+2. Click the rename (pencil) button on the device
+3. Enter a new **Device name** in the **Rename device** dialog and save
+
+**In the App:**
 
 1. Navigate to **API Keys** → **rotki Premium** in the sidebar of the App
 2. Find the device to rename
@@ -77,10 +87,10 @@ Remove devices when:
 
 **On the Website:**
 
-1. Go to the [devices list page](https://rotki.com/home/devices)
+1. Go to the **Devices** list on the [Devices & API](https://rotki.com/home/devices) tab
 2. Find the device to remove
-3. Click **Delete** or **Remove**
-4. Confirm the deletion
+3. Click the delete (trash) button on the device
+4. Confirm in the **Delete device** dialog
 
 **In the App:**
 
@@ -119,7 +129,7 @@ To continue using rotki on a new device:
 If you genuinely need more devices:
 
 1. Review higher tiers on the [pricing page](https://rotki.com/pricing)
-2. Upgrade directly from your [subscription page](https://rotki.com/home/subscription)
+2. Click **Upgrade plan** on the [Overview](https://rotki.com/home/subscription) tab
 3. See [Upgrading Your Subscription](/premium/plans-and-pricing#upgrading-your-subscription) for details
 
 ## Understanding Device Registration
@@ -177,8 +187,8 @@ Avoid running rotki on multiple devices at the same time to prevent data sync co
 
 To see your tier's device limit:
 
-- Visit your [subscription page](https://rotki.com/home/subscription) to see your current tier and limits.
-- Check the [devices list page](https://rotki.com/home/devices) to view a list of all your current devices.
+- Visit the [Overview](https://rotki.com/home/subscription) tab to see your current tier and, under **What your plan includes**, its limits.
+- Check the [Devices & API](https://rotki.com/home/devices) tab to view a list of all your current devices.
 - Navigate to **API Keys** → **rotki Premium** in the app to see your limit and a list of your current devices.
 
 ## Troubleshooting
@@ -232,7 +242,7 @@ If one physical device shows multiple entries:
 If you see devices you don't recognize:
 
 1. **Immediately** remove them from the devices list
-2. Regenerate your API credentials from the [subscription page](https://rotki.com/home/subscription) by clicking **Regenerate**
+2. Replace your API credentials by clicking **Create new credentials** on the [Devices & API](https://rotki.com/home/devices) tab
 3. Update your legitimate devices with the new credentials
 4. Contact [info@rotki.com](mailto:info@rotki.com) to report the issue
 
