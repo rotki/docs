@@ -37,16 +37,15 @@ See [Plans & Pricing](/premium/plans-and-pricing) for details.
 
 Choose from three payment methods:
 
-- **Crypto** - Manual transfer (renewal is done manually)
-- **Credit/Debit Card** - Auto-renewable
-- **PayPal** - Auto-renewable
+- **Card**: renews automatically
+- **PayPal**: renews through PayPal
+- **Crypto**: one payment, no renewal
 
 See [Payment Process](/premium/payment) for step-by-step instructions.
 
 ### 3. Generate Your API Keys
 
-After successful payment, generate your **API Key** and **API Secret**
-by clicking the **Create** button on your [subscription page](https://rotki.com/home/subscription).
+After a successful payment, open the [Devices & API](https://rotki.com/home/devices) tab of your rotki.com account and click **Generate** to create your **API key** and **API secret**.
 
 For detailed instructions, see [Creating API Credentials](/premium/api-keys#creating-api-credentials).
 
@@ -60,31 +59,31 @@ For detailed instructions, see [Using API Credentials in the App](/premium/api-k
 
 ## Managing Your Premium Subscription
 
-Once you have an active subscription, you can manage various aspects through your rotki.com account:
+Once you have an active subscription, you manage it from your rotki.com account. The account area has four tabs: **Overview**, **Billing**, **Devices & API** and **Account**.
 
 ### [Subscription Management](/premium/subscription)
 
-- View subscription details and status
-- Access payment history and invoices
-- Create and manage API keys
-- Create referral codes
-- Cancel your subscription
+- See your plan, next billing date, devices, credit and last payment on Overview
+- Download invoices and edit your invoice details on Billing
+- Upgrade, cancel or resume your subscription
 
 ### [Payment Methods](/premium/payment-methods)
 
-- Add and save credit/debit cards
-- Set default card for renewals
-- Remove saved payment methods
+- Add and remove saved cards on Billing
+- Choose which card pays for renewals
+
+### [API Credentials](/premium/api-keys)
+
+- Create and replace your API key and secret on Devices & API
 
 ### [Device Management](/premium/devices)
 
 - View all devices using your API key
-- Edit device names
-- Remove unused devices
+- Rename and remove devices
 - Monitor device limits
 
 ### [Referral Program](/premium/referrals)
 
-- Generate referral codes
-- Share codes for 10% off (for new subscribers)
-- Track referral benefits (coming soon)
+- Create a referral code and share it
+- People who use your code get a discount on their first subscription
+- Earn account credit that pays for your renewals

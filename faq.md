@@ -48,12 +48,13 @@ It's also worth noting that our current pricing model hasn't changed since 2017.
 
 ### How do I manage my premium subscription?
 
-You can manage your premium subscription, payment methods, devices, and referrals through your rotki.com account. See the [Premium documentation](/premium/) for detailed guides on:
+You manage everything from your [rotki.com account](https://rotki.com/home/subscription), which has four tabs: **Overview**, **Billing**, **Devices & API** and **Account**. See the [Premium documentation](/premium/) for detailed guides on:
 
-- [Managing your subscription](/premium/subscription) - View payment history, cancel subscription
-- [Payment methods](/premium/payment-methods) - Add, remove, or change cards
-- [Device management](/premium/devices) - Manage device limits
-- [Referral program](/premium/referrals) - Create and share referral codes
+- [Managing your subscription](/premium/subscription): upgrade, cancel or resume, download invoices, and set the name, company, VAT ID and address on them
+- [Payment methods](/premium/payment-methods): add or remove cards and choose the one set for auto-renewal
+- [API credentials](/premium/api-keys): create or replace the API key and secret that connect the app
+- [Device management](/premium/devices): rename or remove devices and check your device limit
+- [Referral program](/premium/referrals): share your referral code and see your account credit
 
 ### How do device limits work?
 
