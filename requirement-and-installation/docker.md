@@ -589,7 +589,7 @@ The next time you start the Docker container, the `alice` account will appear on
 
 ## Troubleshooting
 
-If you hit issues, check the logs at `$HOME/.rotki/logs/rotki.log` (or your custom logs volume) and [open an issue on GitHub](https://github.com/rotki/rotki/issues/new/choose) with the relevant lines.
+If you hit issues, check `rotkehlchen.log` and `colibri.log` in `$HOME/.rotki/logs` (or your custom logs volume) and [open an issue on GitHub](https://github.com/rotki/rotki/issues/new/choose) with the relevant lines.
 
 ### Login or saving fails with `403 Cross-origin requests are not allowed`
 

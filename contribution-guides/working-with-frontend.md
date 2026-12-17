@@ -16,13 +16,13 @@ You can override any variable by creating a `.env.development.local` file in `fr
 
 ### Development Tools
 
-| Variable             | Default | Description                                                                                                              |
-| -------------------- | ------- | ------------------------------------------------------------------------------------------------------------------------ |
-| `ENABLE_DEV_TOOLS`   | –       | Set to `true` to enable Vue DevTools in the Electron app during development. Build-time only (used in `vite.config.ts`). |
-| `DEBUGGER_PORT`      | –       | Set a port number to enable the Node.js debugger for the Electron main process (used by the dev script).                 |
-| `VITE_DEV_LOGS`      | –       | When set, stores Electron main process logs in the project directory instead of the system app data directory.           |
-| `VITE_VERBOSE_CACHE` | –       | When set, enables verbose logging for the item cache composable. Useful for debugging cache behavior.                    |
-| `VITE_PERSIST_STORE` | –       | When set to `true`, enables persistence of the Pinia debug store across page reloads.                                    |
+| Variable             | Default | Description                                                                                                                                                 |
+| -------------------- | ------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `ENABLE_DEV_TOOLS`   | –       | Set to `true` to enable Vue DevTools in the Electron app during development. Build-time only (used in `vite.config.ts`).                                    |
+| `DEBUGGER_PORT`      | –       | Set a port number to enable the Node.js debugger for the Electron main process (used by the dev script).                                                    |
+| `VITE_DEV_LOGS`      | –       | When set to any value, even `false`, `pnpm dev` writes the Electron, backend and Colibri logs to `frontend/logs/` instead of the system app data directory. |
+| `VITE_VERBOSE_CACHE` | –       | When set, enables verbose logging for the item cache composable. Useful for debugging cache behavior.                                                       |
+| `VITE_PERSIST_STORE` | –       | When set to `true`, enables persistence of the Pinia debug store across page reloads.                                                                       |
 
 ### API & Service URLs
 
@@ -103,7 +103,7 @@ pnpm dev --instance
 pnpm dev --no-instance
 ```
 
-Plain `pnpm dev` (no flag) continues to use the default ports and the production data directory, exactly as before.
+Plain `pnpm dev` (no flag) continues to use the default ports and the [`develop_data` directory](/contribution-guides/contribute-as-developer#working-with-the-develop-branch).
 
 ### Port Allocation
 
