@@ -138,6 +138,20 @@ To avoid losing information, we recommend copying your account from `data` to `d
 > [!WARNING]
 > If your production data in `data` has syncing with rotki Premium enabled, please ensure that you disable this after copying to `develop_data`, otherwise there is a strong risk of syncing non-production data back to your production environment, and this could cause problems.
 
+### Logs and app settings of a develop build
+
+A develop build is rotki run from the `develop` branch, or a nightly packaged from it. It keeps its logs and its Electron settings apart from an installed release:
+
+| Run                          | Log directory                                                                                 | Log files                                              |
+| ---------------------------- | --------------------------------------------------------------------------------------------- | ------------------------------------------------------ |
+| `pnpm dev`, packaged nightly | `develop_logs`, next to the [release's `logs`](/contribution-guides/#run-rotki-in-debug-mode) | `rotki_electron.log`, `rotkehlchen.log`, `colibri.log` |
+| `pnpm dev:web`               | `frontend/logs` in the checkout                                                               | `rotki_web.log`, `rotkehlchen.log`, `colibri.log`      |
+
+- Each run writes its own files, prefixed with the local start time, for example `20261217_115233_colibri.log`. The Electron, web and Colibri logs of the newest 20 runs are kept. Old `rotkehlchen.log` files are not deleted, so clear them out yourself from time to time.
+- `rotki_web.log` holds the logs of the browser app and the startup output of the backend services.
+- To have `pnpm dev` write to `frontend/logs` too, set [`VITE_DEV_LOGS`](/contribution-guides/working-with-frontend#development-tools).
+- The saved backend options, app settings and passwords of a develop build live in `develop_userdata`, inside the release's Electron user data directory. A develop build does not read or change those of an installed release.
+
 ## Adding new Centralized Exchanges (CEXes)
 
 All centralized exchanges modules live in a separate python file under [here](https://github.com/rotki/rotki/tree/develop/rotkehlchen/exchanges).
