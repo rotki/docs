@@ -336,7 +336,8 @@ Where things are on Windows:
 | What                                 | Path                                                                     |
 | ------------------------------------ | ------------------------------------------------------------------------ |
 | Logs of the installed app            | `%APPDATA%\rotki\logs`                                                   |
-| Logs in development mode             | `frontend\logs` in the checkout                                          |
+| Logs of `pnpm run dev` and nightlies | `%APPDATA%\rotki\develop_logs`                                           |
+| Logs of `pnpm run dev:web`           | `frontend\logs` in the checkout                                          |
 | User data of the installed app       | `%LOCALAPPDATA%\rotki\data`                                              |
 | Development mode data                | `%LOCALAPPDATA%\rotki\develop_data`                                      |
 | Test data and the test-caching clone | `%LOCALAPPDATA%\rotki\test_data` and `%LOCALAPPDATA%\rotki\test-caching` |
