@@ -65,6 +65,8 @@ If rotki fails to start or crashes during use, please [open an issue on GitHub](
 | macOS   | `~/Library/Application Support/rotki/logs/` |
 | Windows | `%APPDATA%\rotki\logs\`                     |
 
+Nightly builds use `develop_logs` instead of `logs` in the same place.
+
 On Windows, you can also run the executable from the Command Prompt to capture startup errors printed to the console.
 
 ## See also
