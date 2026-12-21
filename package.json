@@ -2,7 +2,7 @@
   "name": "@rotki/docs",
   "version": "1.0.0",
   "private": true,
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.29.0",
   "description": "rotki's user guide and facing documentation",
   "type": "module",
   "keywords": [
@@ -30,26 +30,24 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@vitejs/plugin-vue": "6.0.11",
-    "vue": "3.5.46"
+    "@vitejs/plugin-vue": "6.1.1",
+    "vue": "3.5.47"
   },
   "devDependencies": {
     "@rotki/eslint-config": "8.5.0",
     "@rotki/eslint-plugin": "1.10.1",
-    "@types/node": "24.19.2",
-    "@vue/compiler-sfc": "3.5.46",
-    "@vue/runtime-dom": "3.5.46",
+    "@types/node": "24.19.5",
+    "@vue/compiler-sfc": "3.5.47",
+    "@vue/runtime-dom": "3.5.47",
     "cheerio": "1.2.0",
-    "eslint": "10.15.0",
+    "eslint": "10.17.0",
     "eslint-plugin-slop": "0.1.3",
     "eslint-plugin-tsdoc": "0.5.4",
     "husky": "9.1.7",
-    "image-size": "2.1.0",
-    "lint-staged": "17.6.2",
+    "image-size": "2.3.0",
+    "lint-staged": "17.7.0",
     "markdown-it": "14.3.3",
-    "oxc-minify": "0.160.0",
-    "papaparse": "5.7.1",
-    "url": "0.11.4",
+    "papaparse": "5.7.2",
     "vitepress": "2.0.0-alpha.21",
     "vitepress-plugin-llms": "1.15.0",
     "vitepress-plugin-tabs": "0.9.1"
