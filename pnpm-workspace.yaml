@@ -14,14 +14,17 @@ strictDepBuilds: true
 saveExact: true
 
 overrides:
+  # GHSA-4x64-245j-54h4, GHSA-2xp8-p559-r942 and GHSA-9j36-46c5-8qff, pulled in by cheerio
+  # through cheerio-select and css-select; drop once cheerio depends on css-what 8.1.0 or later
+  css-what@<8.1.0: 8.1.0
   # GHSA-238p-pmpm-9mq7, pulled in by @eslint/markdown through micromark-extension-math
-  katex@<0.18.2: 0.18.11
+  katex@<0.18.2: 0.19.1
   # GHSA-g3hv-75wg-m249, pulled in by @typescript-eslint/typescript-estree
-  minimatch@>=7.0.0 <11.0.1: 11.0.9
+  minimatch@>=7.0.0 <11.0.1: 11.0.13
   # oxfmt 0.35 pins tinypool 2.1.0 (GHSA prototype pollution to RCE); drop once
   # @rotki/eslint-config ships an eslint-plugin-format on a fixed oxfmt.
   oxfmt>tinypool: 2.2.0
-  vitepress>vite: npm:vite@8.3.8
+  vitepress>vite: npm:vite@8.4.3
 
 allowBuilds:
   esbuild: true
