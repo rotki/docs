@@ -61,7 +61,7 @@ For editing, you can modify the label or the tags.
 
 > [!WARNING] If a chain is missing
 >
-> Automatic detection can miss activity when your indexer plan excludes a chain. For example, detecting transactions on Base requires a paid Blockscout or Etherscan plan, and Binance Smart Chain requires a paid Etherscan plan.
+> Automatic detection can miss activity when your indexer plan excludes a chain. For example, detecting transactions on Base requires a paid Blockscout or Etherscan plan, and BNB Smart Chain requires a paid Etherscan plan.
 > You can select the chain directly and add the address to track balances. For automatic transaction history, check [which indexers cover the chain](/usage-guides/settings/blockchain#api-keys-and-chain-coverage).
 
 ### Bitcoin Chains

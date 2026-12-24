@@ -18,7 +18,7 @@ Some services require a key to fetch transaction history or historical prices. O
 
 ## Etherscan
 
-[Create an Etherscan account](https://etherscan.io/register) and generate one API key for all supported chains. The free plan covers transaction history on chains such as Ethereum and Arbitrum One. Etherscan requires a paid plan for Base, HyperEVM and Binance Smart Chain.
+[Create an Etherscan account](https://etherscan.io/register) and generate one API key for all supported chains. The free plan covers transaction history on chains such as Ethereum and Arbitrum One. Etherscan requires a paid plan for Base, HyperEVM and BNB Smart Chain.
 
 ## Blockscout
 

@@ -35,7 +35,7 @@ If enabled, ETH2 (staked ETH) will appear as ETH in the UI, and all tables and c
 
 ## Indexers
 
-rotki uses indexers to find transactions for your tracked addresses and to check for activity when adding an address across EVM chains. In **Settings → Chains → Indexer Order**, you can change the default order or choose an order for a specific chain. If one indexer fails, rotki tries the next one in the list.
+rotki uses indexers to find transactions for your tracked addresses and to check for activity when adding an address across EVM chains. In **Settings → Chains → Indexer order**, you can change the default order or choose an order for a specific chain. If one indexer fails, rotki tries the next one in the list.
 
 By default, Base, Optimism and Gnosis list Blockscout first. If rotki detects a paid Etherscan key, it tries Etherscan first on these chains unless you have changed their order.
 
@@ -43,18 +43,18 @@ By default, Base, Optimism and Gnosis list Blockscout first. If rotki detects a 
 
 You only need one of the listed options per chain. Add your keys under [API Keys → External Services](/usage-guides/integrations/external-services#etherscan). Each provider uses a single key across the chains your plan covers.
 
-| Chain                                       | Options for transaction history                                |
-| ------------------------------------------- | -------------------------------------------------------------- |
-| Ethereum                                    | Routescan without a key, or a free Etherscan or Blockscout key |
-| Arbitrum One, Polygon PoS                   | Free Etherscan or Blockscout key                               |
-| Base                                        | Paid Blockscout or paid Etherscan plan                         |
-| Binance Smart Chain, Hyperliquid (HyperEVM) | Paid Etherscan plan                                            |
-| Gnosis, Optimism                            | Free Blockscout key or paid Etherscan plan                     |
-| Monad                                       | Free Etherscan key                                             |
-| Scroll                                      | Free Blockscout key                                            |
+| Chain                                   | Options for transaction history                                |
+| --------------------------------------- | -------------------------------------------------------------- |
+| Ethereum                                | Routescan without a key, or a free Etherscan or Blockscout key |
+| Arbitrum One, Polygon PoS               | Free Etherscan or Blockscout key                               |
+| Base                                    | Paid Blockscout or paid Etherscan plan                         |
+| BNB Smart Chain, Hyperliquid (HyperEVM) | Paid Etherscan plan                                            |
+| Gnosis, Optimism, Robinhood Chain       | Free Blockscout key or paid Etherscan plan                     |
+| Monad, Sonic                            | Free Etherscan key                                             |
+| Ink, Scroll                             | Free Blockscout key                                            |
 
 - **Base** requires a paid plan from either provider, even if rotki suggests a free Blockscout key. If your key works on another chain but fails on Base, check your plan before replacing the key.
-- On **Hyperliquid**, Core balances can appear even if HyperEVM history fails to sync. You may still see Blockscout in the Hyperliquid indexer list. Its public Hyperscan endpoint has been discontinued.
+- On **Hyperliquid**, Core balances can appear even if HyperEVM history fails to sync. rotki uses Etherscan for HyperEVM transactions.
 - **Optimism** history from Blockscout may be incomplete before the Bedrock upgrade.
 
 Provider coverage can change. Check [Etherscan's supported chains](https://docs.etherscan.io/supported-chains) and [Blockscout's plan restrictions](https://docs.blockscout.com/rate-limits) before subscribing.
@@ -67,18 +67,11 @@ If you know which transaction is missing, [add it by hash](/usage-guides/history
 
 ### Suppressing indexer notifications
 
-When a chain has no usable indexer, rotki raises a **"No indexers available"** notification for it.
-If it names a chain you have no intention of configuring, the notification offers to suppress it:
-confirm, and rotki stops raising it for that chain.
+When no indexer can query a chain, rotki reports it in the action center. To silence the report, select **Do not show again for this chain** and confirm.
 
-Suppressed chains are listed under **Suppressed "No indexers available" notifications** on this page.
-Remove a chain from that list to start showing its notification again.
+To see reports for that chain again, remove it from **Suppressed "No indexer" reports** on this page.
 
-![Suppressed indexer notifications](/images/usage-guides/settings/blockchain/indexer_notifications.webp)
-
-Suppression is per chain, so silencing one never silences another. Even without suppressing anything,
-a notification you keep ignoring backs off on its own — see
-[how often a notification repeats](/usage-guides/utilities/#how-often-a-notification-repeats).
+![Suppressed indexer reports](/images/usage-guides/settings/blockchain/indexer_notifications.webp)
 
 ### Recommended settings after upgrading
 
