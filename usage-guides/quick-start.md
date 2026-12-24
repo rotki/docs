@@ -35,14 +35,11 @@ If you have a premium subscription, you can link it during account creation to e
 
 ## 3. Optimize Your Setup
 
-Before adding accounts, set up a few things to make account detection and balance queries much faster:
+Before adding EVM accounts, [check which keys your chains need](/usage-guides/settings/blockchain#api-keys-and-chain-coverage). A free Etherscan key covers Arbitrum One, while Base transaction history requires a paid Blockscout or Etherscan plan.
 
-- **Etherscan API Key** — Free and significantly speeds up EVM queries (and is required for some chains like Binance Smart Chain). Go to **API Keys → External Services** and add your key. See [External Services](/usage-guides/integrations/external-services#etherscan).
-- **Custom RPC Nodes** — Add your own RPC endpoints (e.g., from Alchemy or Infura) for faster blockchain queries. Configure in **Settings → RPC Nodes**. See [RPC Node Settings](/usage-guides/settings/blockchain#rpc-node-setting).
-- **Indexer Configuration** — Adjust the order of indexers (Etherscan, Blockscout, Routescan) per chain for optimal performance. See [Indexers](/usage-guides/settings/blockchain#indexers).
-
-> [!TIP]
-> At minimum, we strongly recommend adding a free Etherscan API key **before** adding your blockchain accounts. Without it, EVM queries and token detection will be significantly slower.
+- Add your keys under [API Keys → External Services](/usage-guides/integrations/external-services#etherscan).
+- Choose which indexer rotki tries first for each chain under [Settings → Chains](/usage-guides/settings/blockchain#indexers).
+- For faster balance queries, add your own RPC endpoints under [Settings → RPC Nodes](/usage-guides/settings/blockchain#rpc-node-setting).
 
 ## 4. Add Your Accounts
 
