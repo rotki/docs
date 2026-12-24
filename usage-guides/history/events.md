@@ -131,7 +131,9 @@ Events can be exported as CSV, click on `Export CSV` button and accept prompt to
 
 ![Add transaction by hash](/images/usage-guides/history/events/add_tx_by_hash.webp)
 
-If you want to add a transaction that was either deleted or for some reason missed, or was not found by rotki, you can add it by transaction hash by clicking the menu as seen in the picture.
+To recover a missing EVM transaction, open the **⋮** menu in **History Events** and select **Add transaction by tx hash**. Select the chain and the tracked address, paste the transaction hash and click **Save**.
+
+rotki can fetch the transaction and its receipt from an RPC node even if your [indexer plan](/usage-guides/settings/blockchain#api-keys-and-chain-coverage) excludes the chain. This only recovers the selected transaction. Internal transfers may still be missing, so compare the decoded events with the block explorer before relying on them for accounting.
 
 ## Re-Pulling events missed in the past
 
