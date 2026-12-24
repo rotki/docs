@@ -61,7 +61,7 @@ Provider coverage can change. Check [Etherscan's supported chains](https://docs.
 
 ### When balances appear but transactions are missing
 
-rotki can read balances from an RPC node even when an indexer cannot fetch your transaction history. Some assets, such as Uniswap V3 positions, can still be missing if rotki has yet to decode the transaction that created them.
+rotki can read balances from an RPC node even when an indexer cannot fetch your transaction history. If a directly held Uniswap V3 position is missing, [search for it on the account](/usage-guides/portfolio/accounts#find-uniswap-v3-positions).
 
 If you know which transaction is missing, [add it by hash](/usage-guides/history/events#add-transaction-by-hash) and refresh the chain's balances. Check the decoded events for missing internal transfers before matching movements or bridges.
 

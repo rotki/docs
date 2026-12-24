@@ -176,6 +176,20 @@ For EVM accounts, it is possible to trigger the process of detecting tokens befo
 
 ![The per-chain view of an expanded account, with a refresh button on each chain row](/images/usage-guides/portfolio/accounts/refresh_chain_row_tokens.webp)
 
+### Find Uniswap V3 positions
+
+If a Uniswap V3 position is missing from your dashboard, you can search for it even when your transaction history is incomplete. You need a working [RPC connection](/usage-guides/settings/blockchain#rpc-node-setting) to the chain. No paid indexer subscription is required for this search.
+
+1. In the sidebar, open **Accounts → EVM**.
+2. Open the three-dot menu on the account's row and select **Find Uniswap V3 positions**.
+3. If prompted, choose a chain. If only one chain is available, the search starts immediately on the chain shown under the action.
+
+rotki reports how many position NFTs the account holds directly and refreshes its balances on that chain. The count includes positions with no remaining liquidity. It excludes positions held by a staking contract or another address.
+
+The search supports Ethereum, Arbitrum One, Base, Optimism, Polygon PoS and BNB Smart Chain. If a chain is missing, check that you track the account on that chain and that you haven't [skipped queries for the chain or address](/usage-guides/settings/blockchain#skip-chains-and-addresses).
+
+You can now [look up the position's value on the dashboard](/usage-guides/portfolio/dashboard#uniswap-v3-positions). The search leaves transaction history unchanged. To recover a missing transaction, [add it by hash](/usage-guides/history/events#add-transaction-by-hash).
+
 ### Import and Export Blockchain Accounts (CSV)
 
 You can export your blockchain accounts to CSV and then import them again into another rotki account (if you need to do it for your tax accountant, etc.). Also, if you have many accounts that you want to add to rotki, you can create your CSV and import it into rotki.

@@ -113,9 +113,17 @@ The assets table shows all your holdings aggregated across all sources. Each row
 > [!TIP]
 > If an asset shows a warning icon, it means the asset is not recognized by rotki's asset database. You can click the warning to navigate to the manual balance page for that asset.
 
+### Uniswap V3 positions
+
+Each Uniswap V3 position appears separately in the **Assets** table. Search for `UNI-V3-POS-` followed by the position ID, for example `UNI-V3-POS-1234`. If a position is missing, [search for it on the account that holds it](/usage-guides/portfolio/accounts#find-uniswap-v3-positions).
+
+The estimated value includes your active liquidity, uncollected fees and any tokens you withdrew from the pool but have yet to collect. If you remove all liquidity but haven't collected the tokens yet, the position can still have value.
+
+After you collect, refresh the account's balances. rotki then counts the collected tokens in your wallet and removes them from the position's value.
+
 ## Liquidity Pools
 
-If you have assets in DeFi liquidity pools, a **Liquidity Pools** table appears below the assets table. It shows:
+If you hold Uniswap V2 or SushiSwap pool tokens, the **Liquidity Pools** table below the assets table shows these details for each pool.
 
 - Pool name with icons for the constituent assets
 - Total value of your position
