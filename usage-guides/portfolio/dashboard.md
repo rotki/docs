@@ -115,11 +115,15 @@ The assets table shows all your holdings aggregated across all sources. Each row
 
 ### Uniswap V3 positions
 
-Each Uniswap V3 position appears separately in the **Assets** table. Search for `UNI-V3-POS-` followed by the position ID, for example `UNI-V3-POS-1234`. If a position is missing, [search for it on the account that holds it](/usage-guides/portfolio/accounts#find-uniswap-v3-positions).
+In the **Assets** table, search for `UNI-V3-POS-` followed by the position ID. For example, to find position #1234, enter `UNI-V3-POS-1234`.
+
+If the position is missing, [search for it on the account that holds it](/usage-guides/portfolio/accounts#find-uniswap-v3-positions). If rotki finds it but the table still doesn't show it, check [Hide small balances](/usage-guides/portfolio/balances#hide-small-balances). This filter hides positions at or below the threshold, including positions that don't have a price yet.
 
 The estimated value includes your active liquidity, uncollected fees and any tokens you withdrew from the pool but have yet to collect. If you remove all liquidity but haven't collected the tokens yet, the position can still have value.
 
-After you collect, refresh the account's balances. rotki then counts the collected tokens in your wallet and removes them from the position's value.
+If rotki can't read the latest fee data, the estimate may omit newly earned fees. Refresh the account's balances to try again.
+
+After you collect, refresh your balances. The position's value no longer includes the collected tokens. If you track the receiving wallet, you'll see the tokens there.
 
 ## Liquidity Pools
 
