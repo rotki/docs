@@ -6,36 +6,25 @@ description: Add external service API keys in rotki such as Etherscan, Blockscou
 
 ## Why External API Keys Are Needed
 
-Required for accessing:
-
-- Historical crypto prices
-- EVM transactions
-- Other external data services
+Some services require a key to fetch transaction history or historical prices. Others let you query without a key but offer higher rate limits when you add one.
 
 ## How to Add External API Keys:
 
-1. Create free account on service website
-2. Generate API key
-3. In rotki:
-   - Go to `API Keys → External Services`
-   - Enter your API key(s)
+1. Generate an API key on the service's website.
+2. In rotki, open **API Keys → External Services**.
+3. Enter the key for that service and save it.
 
 ![External services](/images/usage-guides/integrations/external-services/overview.webp)
 
 ## Etherscan
 
-We **strongly recommend** getting an Etherscan API Key - it's completely free and will make the queries much faster!
-Without it, the queries will be really slow. You just need to:
-
-1. Create an account at [here](https://etherscan.io/register)
-2. Generate a free API Key
-3. Add the key to rotki.
-
-You only need one Etherscan API key for all EVM chains since the key is now unified.
+[Create an Etherscan account](https://etherscan.io/register) and generate one API key for all supported chains. The free plan covers transaction history on chains such as Ethereum and Arbitrum One. Etherscan requires a paid plan for Base, HyperEVM and BNB Smart Chain.
 
 ## Blockscout
 
-Blockscout is an open-source blockchain explorer that rotki can use as an alternative data source for on-chain transactions and token transfers. You can add per-chain API keys, allowing rotki to query Blockscout instances for specific EVM chains. This can be useful as a fallback or supplement to Etherscan.
+[Generate a Blockscout API key](https://dev.blockscout.com/) and enter it once in rotki. The free plan covers chains such as Optimism, Gnosis and Scroll. Base requires a paid plan.
+
+Check [API keys and chain coverage](/usage-guides/settings/blockchain#api-keys-and-chain-coverage) to see which providers and plans work for each chain.
 
 ## Helius
 

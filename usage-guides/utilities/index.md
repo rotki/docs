@@ -61,17 +61,7 @@ account, so it stays as you left it the next time you log in.
 
 ### How often a notification repeats
 
-Notifications about a condition that persists — a missing API key, or a chain with no indexer
-available — would otherwise greet you at every login. Instead each one backs off: you see it
-immediately, then again a day later, then two days after that, then a week after that, and after
-that it stops interrupting you.
-
-It still appears in the notification area with its action, so you can deal with it whenever you
-like, and the schedule starts over if you change that chain's indexer order or that service's key.
-Chains and services are tracked separately, so silencing one never affects another.
-
-To stop the "No indexers available" notification for a chain you have no intention of configuring,
-see [Suppressing indexer notifications](/usage-guides/settings/blockchain#suppressing-indexer-notifications).
+When rotki detects the same problem again, it updates the existing report in the action center. You see one report per service for missing API keys and one per chain for unavailable indexers. If a chain you do not use keeps appearing, you can [silence its indexer reports](/usage-guides/settings/blockchain#suppressing-indexer-notifications) without affecting the other chains.
 
 ### Clearing notifications
 
